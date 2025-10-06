@@ -13,8 +13,8 @@ function renderEmployees() {
         div.classList.add('employee-item');
         div.innerHTML = `
           <div class="employee-info">
-            <strong>${emp.name}</strong>
-            <span>${emp.phone}</span>
+            <strong>Name: ${emp.name}</strong>
+            <span>Phn: ${emp.phone}</span>
           </div>
           <div class="actions">
             <button onclick="editEmployee(${index})">Edit</button>
